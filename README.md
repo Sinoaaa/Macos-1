@@ -6,6 +6,12 @@ Dawn Winery's custom Proton fork with fixes for various games :xdd:
 
 Need help? [Join us on Discord!](https://discord.gg/ck37X6UWBp)
 
+## Experimental macOS port
+
+This fork includes an independent Apple Silicon research track in [`macos/`](macos/README.md). It reuses this DWProton source tree while replacing the Linux runtime and D3D11 graphics path with a macOS Wine + Rosetta 2 + DXMT architecture. The macOS work is experimental, unofficial, and currently targets 64-bit D3D11 applications only.
+
+Start with the [macOS project outline](macos/README.md) and [roadmap](macos/ROADMAP.md).
+
 Features:
 - Based on [Proton-CachyOS](https://github.com/CachyOS/proton-cachyos), including all its latest features!
 - Includes latest fixes for anime games by the Dawn Winery team 🍷

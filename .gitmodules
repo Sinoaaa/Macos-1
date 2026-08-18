@@ -1,7 +1,7 @@
 [submodule "wine"]
 	path = wine
-	url = https://dawn.wine/dawn-winery/wine-dwproton.git
-	branch = base
+	url = https://github.com/Shiyukine/wine-dwproton-macos.git
+	branch = main
 [submodule "meson"]
 	path = meson
 	url = https://github.com/mesonbuild/meson.git
@@ -166,3 +166,7 @@
 [submodule "steamrtdeps/7zip"]
 	path = steamrtdeps/7zip
 	url = https://github.com/ip7z/7zip
+[submodule "macos/vendor/dxmt"]
+	path = macos/vendor/dxmt
+	url = https://github.com/3Shain/dxmt.git
+	branch = main
