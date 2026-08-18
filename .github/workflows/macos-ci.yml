@@ -1,0 +1,17 @@
+name: repository-checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  shell-and-layout:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate scripts and repository layout
+        run: make check
+        working-directory: macos

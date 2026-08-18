@@ -1,0 +1,10 @@
+.DS_Store
+.env.local
+.sources/
+.build/
+.cache/
+.prefixes/
+artifacts/
+logs/
+*.log
+compile_commands.json
