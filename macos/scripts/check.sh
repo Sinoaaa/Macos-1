@@ -16,6 +16,9 @@ required_files=(
   scripts/build-wine.sh
   scripts/build-llvm15.sh
   scripts/build-dxmt.sh
+  scripts/prepare-prefix.sh
+  scripts/install-dxmt.sh
+  scripts/smoke-test.sh
   scripts/run.sh
 )
 
